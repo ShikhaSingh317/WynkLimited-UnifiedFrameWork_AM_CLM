@@ -1,0 +1,676 @@
+2025-08-18 00:21:05.093 [main] INFO  config.ConfigManager - ✅ Configuration loaded successfully from config.properties
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - 
+🔧 Current Configuration:
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - ==========================
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - Base URL: https://audience-manager.india.airtel.com
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - Endpoint: /adtechfederation/federation/user/profile
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - API Key: OGE2YWFjZj...
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - Source: PROMOTION
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - Client Name: PROMOTION_RECHARGE
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - Version: V1
+2025-08-18 00:21:05.094 [main] INFO  config.ConfigManager - Test SI: 918791913232
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - Test RTN: 6789123456
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - Expected Circle: Delhi
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - Expected SI LOB: POSTPAID
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - Connect Timeout: 30s
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - Read Timeout: 30s
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - SSL Relaxed Validation: true
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - SSL Allow All Hostnames: true
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - Response Time Threshold: 1000ms
+2025-08-18 00:21:05.095 [main] INFO  config.ConfigManager - ==========================
+
+2025-08-18 00:21:05.155 [main] INFO  tests.FederationApiTest - 
+📊 Starting Profile Data Validation Test...
+2025-08-18 00:21:05.155 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:21:05.156 [main] INFO  tests.FederationApiTest - 🧪 Created test request for profile data validation
+2025-08-18 00:21:05.205 [main] INFO  controller.FederationController - 🎮 Controller: Starting user profile retrieval...
+2025-08-18 00:21:05.205 [main] INFO  service.FederationService - 🔧 Service: Processing request...
+2025-08-18 00:21:05.206 [main] INFO  adapter.FederationApiAdapter - 🌐 Calling Federation API...
+2025-08-18 00:21:05.358 [main] INFO  adapter.FederationApiAdapter - 🔓 Using relaxed SSL validation (trusting all certificates)
+2025-08-18 00:21:05.979 [main] INFO  utils.HttpLoggingUtil - 🌐 HTTP Request (curl format):
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - curl -X POST \
+  --header 'source: PROMOTION' \
+  --header 'clientName: PROMOTION_RECHARGE' \
+  --header 'version: V1' \
+  --header 'Content-Type: application/json' \
+  --header 'api-key: OGE2YWFjZjUtZTNiYi01MDkxLTUyMGEtNTc5NDUzODJlYzIx' \
+  --data '{
+  "primaryIds" : [ {
+    "id" : "918791913232",
+    "type" : "SI"
+  }, {
+    "id" : "6789123456",
+    "type" : "RTN"
+  } ]
+}' \
+  'https://audience-manager.india.airtel.com/adtechfederation/federation/user/profile'
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - 📥 HTTP Response:
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - Status Code: 200
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - Status Line: HTTP/1.1 200 OK
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil - Response Headers:
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil -   vary: accept-encoding
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil -   content-encoding: gzip
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil -   content-type: application/json
+2025-08-18 00:21:05.980 [main] INFO  utils.HttpLoggingUtil -   date: Sun, 17 Aug 2025 18:51:05 GMT
+2025-08-18 00:21:05.981 [main] INFO  utils.HttpLoggingUtil -   x-envoy-upstream-service-time: 17
+2025-08-18 00:21:05.981 [main] INFO  utils.HttpLoggingUtil -   server: envoy
+2025-08-18 00:21:05.981 [main] INFO  utils.HttpLoggingUtil -   transfer-encoding: chunked
+2025-08-18 00:21:05.981 [main] INFO  utils.HttpLoggingUtil - Response Body:
+2025-08-18 00:21:05.994 [main] INFO  utils.HttpLoggingUtil - {
+  "ruleEngineData" : {
+    "profiles" : [ {
+      "pref_comm_lang" : "English",
+      "aon" : 389,
+      "isAirtelService" : true,
+      "e_learner" : "0",
+      "circle_id" : "102",
+      "gender" : "female",
+      "affluent" : "0",
+      "act_date" : "2024-07-24T10:06:26Z",
+      "is_mapp" : "1",
+      "cust_type" : "B2C",
+      "si" : "918791913232",
+      "restrs" : "0",
+      "ott_audi" : "0",
+      "dlvry_exec" : "0",
+      "pymnt_mthd" : "Cash",
+      "fname" : "Natasha",
+      "og_b_d" : "2037-12-28T18:30:00Z",
+      "cust_class" : "Airtel Employee",
+      "si_lob" : "POSTPAID",
+      "fst_tag" : "0",
+      "rtn" : "8010175872",
+      "vipflag" : "Normal",
+      "cust_seg" : "Platinum",
+      "dev_4g_capable" : "1",
+      "bill_pn_rent" : 34900,
+      "staticEngine" : {
+        "CL_27485452528871196" : 1
+      },
+      "si_sts" : "Active",
+      "imei" : "867901056648547",
+      "circle" : "Delhi"
+    } ]
+  },
+  "userData" : {
+    "profiles" : [ {
+      "aon" : 389,
+      "isAirtelService" : true,
+      "circle_id" : "102",
+      "si" : "918791913232",
+      "si_lob" : "POSTPAID",
+      "circle" : "Delhi",
+      "rtn" : "8010175872"
+    } ]
+  }
+}
+2025-08-18 00:21:05.994 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:05.994 [main] INFO  adapter.FederationApiAdapter - 📥 Response Code: 200
+2025-08-18 00:21:05.994 [main] INFO  adapter.FederationApiAdapter - 📋 Response Body: {"ruleEngineData":{"profiles":[{"pref_comm_lang":"English","aon":389,"isAirtelService":true,"e_learner":"0","circle_id":"102","gender":"female","affluent":"0","act_date":"2024-07-24T10:06:26Z","is_mapp":"1","cust_type":"B2C","si":"918791913232","restrs":"0","ott_audi":"0","dlvry_exec":"0","pymnt_mthd":"Cash","fname":"Natasha","og_b_d":"2037-12-28T18:30:00Z","cust_class":"Airtel Employee","si_lob":"POSTPAID","fst_tag":"0","rtn":"8010175872","vipflag":"Normal","cust_seg":"Platinum","dev_4g_capable":"1","bill_pn_rent":34900,"staticEngine":{"CL_27485452528871196":1},"si_sts":"Active","imei":"867901056648547","circle":"Delhi"}]},"userData":{"profiles":[{"aon":389,"isAirtelService":true,"circle_id":"102","si":"918791913232","si_lob":"POSTPAID","circle":"Delhi","rtn":"8010175872"}]}}
+2025-08-18 00:21:05.994 [main] INFO  service.FederationService - ✅ Service: API call successful!
+2025-08-18 00:21:06.003 [main] INFO  service.FederationService - 🎯 Service: Response parsed successfully!
+2025-08-18 00:21:06.003 [main] INFO  controller.FederationController - ✅ Controller: User profile retrieved successfully!
+2025-08-18 00:21:06.003 [main] INFO  tests.FederationApiTest - 🔍 Validating ruleEngineData profiles...
+2025-08-18 00:21:06.004 [main] INFO  tests.FederationApiTest - ✅ ruleEngineData profiles validated successfully
+2025-08-18 00:21:06.004 [main] INFO  tests.FederationApiTest -    - SI: 918791913232
+2025-08-18 00:21:06.004 [main] INFO  tests.FederationApiTest -    - RTN: 8010175872
+2025-08-18 00:21:06.004 [main] INFO  tests.FederationApiTest -    - Circle: Delhi
+2025-08-18 00:21:06.004 [main] INFO  tests.FederationApiTest -    - SI LOB: POSTPAID
+2025-08-18 00:21:06.004 [main] INFO  tests.FederationApiTest - 🔍 Validating userData profiles...
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest - ✅ userData profiles validated successfully
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest -    - SI: 918791913232
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest -    - RTN: 8010175872
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest -    - Circle: Delhi
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest -    - SI LOB: POSTPAID
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest - 
+🎉 TEST PASSED! All profile data validation successful!
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest - 📊 Profile counts:
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest -    - ruleEngineData profiles: 1
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest -    - userData profiles: 1
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest - ✅ Profile Data Validation Test - PASSED
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:21:06.005 [main] INFO  tests.FederationApiTest - 🏁 Profile Data Validation Test completed!
+
+2025-08-18 00:21:06.033 [main] INFO  tests.FederationApiTest - 
+⏱️  Starting Response Time Test...
+2025-08-18 00:21:06.033 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:21:06.033 [main] INFO  tests.FederationApiTest - 🧪 Created test request for response time test
+2025-08-18 00:21:06.034 [main] INFO  controller.FederationController - 🎮 Controller: Starting user profile retrieval...
+2025-08-18 00:21:06.034 [main] INFO  service.FederationService - 🔧 Service: Processing request...
+2025-08-18 00:21:06.035 [main] INFO  adapter.FederationApiAdapter - 🌐 Calling Federation API...
+2025-08-18 00:21:06.036 [main] INFO  adapter.FederationApiAdapter - 🔓 Using relaxed SSL validation (trusting all certificates)
+2025-08-18 00:21:06.271 [main] INFO  utils.HttpLoggingUtil - 🌐 HTTP Request (curl format):
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - curl -X POST \
+  --header 'source: PROMOTION' \
+  --header 'clientName: PROMOTION_RECHARGE' \
+  --header 'version: V1' \
+  --header 'Content-Type: application/json' \
+  --header 'api-key: OGE2YWFjZjUtZTNiYi01MDkxLTUyMGEtNTc5NDUzODJlYzIx' \
+  --data '{
+  "primaryIds" : [ {
+    "id" : "918791913232",
+    "type" : "SI"
+  }, {
+    "id" : "6789123456",
+    "type" : "RTN"
+  } ]
+}' \
+  'https://audience-manager.india.airtel.com/adtechfederation/federation/user/profile'
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - 📥 HTTP Response:
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - Status Code: 200
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - Status Line: HTTP/1.1 200 OK
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil - Response Headers:
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil -   vary: accept-encoding
+2025-08-18 00:21:06.272 [main] INFO  utils.HttpLoggingUtil -   content-encoding: gzip
+2025-08-18 00:21:06.273 [main] INFO  utils.HttpLoggingUtil -   content-type: application/json
+2025-08-18 00:21:06.273 [main] INFO  utils.HttpLoggingUtil -   date: Sun, 17 Aug 2025 18:51:05 GMT
+2025-08-18 00:21:06.273 [main] INFO  utils.HttpLoggingUtil -   x-envoy-upstream-service-time: 19
+2025-08-18 00:21:06.273 [main] INFO  utils.HttpLoggingUtil -   server: envoy
+2025-08-18 00:21:06.273 [main] INFO  utils.HttpLoggingUtil -   transfer-encoding: chunked
+2025-08-18 00:21:06.273 [main] INFO  utils.HttpLoggingUtil - Response Body:
+2025-08-18 00:21:06.274 [main] INFO  utils.HttpLoggingUtil - {
+  "ruleEngineData" : {
+    "profiles" : [ {
+      "pref_comm_lang" : "English",
+      "aon" : 389,
+      "isAirtelService" : true,
+      "e_learner" : "0",
+      "circle_id" : "102",
+      "gender" : "female",
+      "affluent" : "0",
+      "act_date" : "2024-07-24T10:06:26Z",
+      "is_mapp" : "1",
+      "cust_type" : "B2C",
+      "si" : "918791913232",
+      "restrs" : "0",
+      "ott_audi" : "0",
+      "dlvry_exec" : "0",
+      "pymnt_mthd" : "Cash",
+      "fname" : "Natasha",
+      "og_b_d" : "2037-12-28T18:30:00Z",
+      "cust_class" : "Airtel Employee",
+      "si_lob" : "POSTPAID",
+      "fst_tag" : "0",
+      "rtn" : "8010175872",
+      "vipflag" : "Normal",
+      "cust_seg" : "Platinum",
+      "dev_4g_capable" : "1",
+      "bill_pn_rent" : 34900,
+      "staticEngine" : {
+        "CL_27485452528871196" : 1
+      },
+      "si_sts" : "Active",
+      "imei" : "867901056648547",
+      "circle" : "Delhi"
+    } ]
+  },
+  "userData" : {
+    "profiles" : [ {
+      "aon" : 389,
+      "isAirtelService" : true,
+      "circle_id" : "102",
+      "si" : "918791913232",
+      "si_lob" : "POSTPAID",
+      "circle" : "Delhi",
+      "rtn" : "8010175872"
+    } ]
+  }
+}
+2025-08-18 00:21:06.274 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.274 [main] INFO  adapter.FederationApiAdapter - 📥 Response Code: 200
+2025-08-18 00:21:06.274 [main] INFO  adapter.FederationApiAdapter - 📋 Response Body: {"ruleEngineData":{"profiles":[{"pref_comm_lang":"English","aon":389,"isAirtelService":true,"e_learner":"0","circle_id":"102","gender":"female","affluent":"0","act_date":"2024-07-24T10:06:26Z","is_mapp":"1","cust_type":"B2C","si":"918791913232","restrs":"0","ott_audi":"0","dlvry_exec":"0","pymnt_mthd":"Cash","fname":"Natasha","og_b_d":"2037-12-28T18:30:00Z","cust_class":"Airtel Employee","si_lob":"POSTPAID","fst_tag":"0","rtn":"8010175872","vipflag":"Normal","cust_seg":"Platinum","dev_4g_capable":"1","bill_pn_rent":34900,"staticEngine":{"CL_27485452528871196":1},"si_sts":"Active","imei":"867901056648547","circle":"Delhi"}]},"userData":{"profiles":[{"aon":389,"isAirtelService":true,"circle_id":"102","si":"918791913232","si_lob":"POSTPAID","circle":"Delhi","rtn":"8010175872"}]}}
+2025-08-18 00:21:06.274 [main] INFO  service.FederationService - ✅ Service: API call successful!
+2025-08-18 00:21:06.276 [main] INFO  service.FederationService - 🎯 Service: Response parsed successfully!
+2025-08-18 00:21:06.277 [main] INFO  controller.FederationController - ✅ Controller: User profile retrieved successfully!
+2025-08-18 00:21:06.279 [main] INFO  tests.FederationApiTest - ⏱️  Response time: 244ms
+2025-08-18 00:21:06.279 [main] INFO  tests.FederationApiTest - ⏱️  Threshold: 1000ms
+2025-08-18 00:21:06.279 [main] INFO  tests.FederationApiTest - ✅ Response time is under 1000ms - PASSED!
+2025-08-18 00:21:06.279 [main] INFO  tests.FederationApiTest - ✅ Response Time Test - PASSED
+2025-08-18 00:21:06.279 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:21:06.279 [main] INFO  tests.FederationApiTest - 🏁 Response Time Test completed!
+
+2025-08-18 00:21:06.284 [main] INFO  tests.FederationApiTest - 
+🚀 Starting Federation API Test...
+2025-08-18 00:21:06.284 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:21:06.284 [main] INFO  tests.FederationApiTest - 🧪 Created test request with SI: 918791913232 and RTN: 6789123456
+2025-08-18 00:21:06.284 [main] INFO  controller.FederationController - 🎮 Controller: Starting user profile retrieval...
+2025-08-18 00:21:06.285 [main] INFO  service.FederationService - 🔧 Service: Processing request...
+2025-08-18 00:21:06.285 [main] INFO  adapter.FederationApiAdapter - 🌐 Calling Federation API...
+2025-08-18 00:21:06.285 [main] INFO  adapter.FederationApiAdapter - 🔓 Using relaxed SSL validation (trusting all certificates)
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - 🌐 HTTP Request (curl format):
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - curl -X POST \
+  --header 'source: PROMOTION' \
+  --header 'clientName: PROMOTION_RECHARGE' \
+  --header 'version: V1' \
+  --header 'Content-Type: application/json' \
+  --header 'api-key: OGE2YWFjZjUtZTNiYi01MDkxLTUyMGEtNTc5NDUzODJlYzIx' \
+  --data '{
+  "primaryIds" : [ {
+    "id" : "918791913232",
+    "type" : "SI"
+  }, {
+    "id" : "6789123456",
+    "type" : "RTN"
+  } ]
+}' \
+  'https://audience-manager.india.airtel.com/adtechfederation/federation/user/profile'
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - 📥 HTTP Response:
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - Status Code: 200
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - Status Line: HTTP/1.1 200 OK
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - Response Headers:
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   vary: accept-encoding
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   content-encoding: gzip
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   content-type: application/json
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   date: Sun, 17 Aug 2025 18:51:06 GMT
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   x-envoy-upstream-service-time: 21
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   server: envoy
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil -   transfer-encoding: chunked
+2025-08-18 00:21:06.369 [main] INFO  utils.HttpLoggingUtil - Response Body:
+2025-08-18 00:21:06.370 [main] INFO  utils.HttpLoggingUtil - {
+  "ruleEngineData" : {
+    "profiles" : [ {
+      "pref_comm_lang" : "English",
+      "aon" : 389,
+      "isAirtelService" : true,
+      "e_learner" : "0",
+      "circle_id" : "102",
+      "gender" : "female",
+      "affluent" : "0",
+      "act_date" : "2024-07-24T10:06:26Z",
+      "is_mapp" : "1",
+      "cust_type" : "B2C",
+      "si" : "918791913232",
+      "restrs" : "0",
+      "ott_audi" : "0",
+      "dlvry_exec" : "0",
+      "pymnt_mthd" : "Cash",
+      "fname" : "Natasha",
+      "og_b_d" : "2037-12-28T18:30:00Z",
+      "cust_class" : "Airtel Employee",
+      "si_lob" : "POSTPAID",
+      "fst_tag" : "0",
+      "rtn" : "8010175872",
+      "vipflag" : "Normal",
+      "cust_seg" : "Platinum",
+      "dev_4g_capable" : "1",
+      "bill_pn_rent" : 34900,
+      "staticEngine" : {
+        "CL_27485452528871196" : 1
+      },
+      "si_sts" : "Active",
+      "imei" : "867901056648547",
+      "circle" : "Delhi"
+    } ]
+  },
+  "userData" : {
+    "profiles" : [ {
+      "aon" : 389,
+      "isAirtelService" : true,
+      "circle_id" : "102",
+      "si" : "918791913232",
+      "si_lob" : "POSTPAID",
+      "circle" : "Delhi",
+      "rtn" : "8010175872"
+    } ]
+  }
+}
+2025-08-18 00:21:06.370 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:21:06.370 [main] INFO  adapter.FederationApiAdapter - 📥 Response Code: 200
+2025-08-18 00:21:06.370 [main] INFO  adapter.FederationApiAdapter - 📋 Response Body: {"ruleEngineData":{"profiles":[{"pref_comm_lang":"English","aon":389,"isAirtelService":true,"e_learner":"0","circle_id":"102","gender":"female","affluent":"0","act_date":"2024-07-24T10:06:26Z","is_mapp":"1","cust_type":"B2C","si":"918791913232","restrs":"0","ott_audi":"0","dlvry_exec":"0","pymnt_mthd":"Cash","fname":"Natasha","og_b_d":"2037-12-28T18:30:00Z","cust_class":"Airtel Employee","si_lob":"POSTPAID","fst_tag":"0","rtn":"8010175872","vipflag":"Normal","cust_seg":"Platinum","dev_4g_capable":"1","bill_pn_rent":34900,"staticEngine":{"CL_27485452528871196":1},"si_sts":"Active","imei":"867901056648547","circle":"Delhi"}]},"userData":{"profiles":[{"aon":389,"isAirtelService":true,"circle_id":"102","si":"918791913232","si_lob":"POSTPAID","circle":"Delhi","rtn":"8010175872"}]}}
+2025-08-18 00:21:06.370 [main] INFO  service.FederationService - ✅ Service: API call successful!
+2025-08-18 00:21:06.372 [main] INFO  service.FederationService - 🎯 Service: Response parsed successfully!
+2025-08-18 00:21:06.372 [main] INFO  controller.FederationController - ✅ Controller: User profile retrieved successfully!
+2025-08-18 00:21:06.372 [main] INFO  tests.FederationApiTest - ✅ Response received successfully
+2025-08-18 00:21:06.372 [main] INFO  tests.FederationApiTest - 
+🎉 TEST PASSED! Federation API returned 200 success!
+2025-08-18 00:21:06.372 [main] INFO  tests.FederationApiTest - ✅ Federation API Test - PASSED
+2025-08-18 00:21:06.372 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:21:06.372 [main] INFO  tests.FederationApiTest - 🏁 Test completed!
+
+2025-08-18 00:31:01.243 [main] INFO  config.ConfigManager - ✅ Configuration loaded successfully from config.properties
+2025-08-18 00:31:01.244 [main] INFO  config.ConfigManager - 
+🔧 Current Configuration:
+2025-08-18 00:31:01.244 [main] INFO  config.ConfigManager - ==========================
+2025-08-18 00:31:01.244 [main] INFO  config.ConfigManager - Base URL: https://audience-manager.india.airtel.com
+2025-08-18 00:31:01.244 [main] INFO  config.ConfigManager - Endpoint: /adtechfederation/federation/user/profile
+2025-08-18 00:31:01.244 [main] INFO  config.ConfigManager - API Key: OGE2YWFjZj...
+2025-08-18 00:31:01.244 [main] INFO  config.ConfigManager - Source: PROMOTION
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Client Name: PROMOTION_RECHARGE
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Version: V1
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Test SI: 918791913232
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Test RTN: 6789123456
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Expected Circle: Delhi
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Expected SI LOB: POSTPAID
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Connect Timeout: 30s
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Read Timeout: 30s
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - SSL Relaxed Validation: true
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - SSL Allow All Hostnames: true
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - Response Time Threshold: 1000ms
+2025-08-18 00:31:01.245 [main] INFO  config.ConfigManager - ==========================
+
+2025-08-18 00:31:01.275 [main] INFO  tests.FederationApiTest - 
+📊 Starting Profile Data Validation Test...
+2025-08-18 00:31:01.275 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:31:01.276 [main] INFO  tests.FederationApiTest - 🧪 Created test request for profile data validation
+2025-08-18 00:31:01.329 [main] INFO  controller.FederationController - 🎮 Controller: Starting user profile retrieval...
+2025-08-18 00:31:01.329 [main] INFO  service.FederationService - 🔧 Service: Processing request...
+2025-08-18 00:31:01.329 [main] INFO  adapter.FederationApiAdapter - 🌐 Calling Federation API...
+2025-08-18 00:31:01.482 [main] INFO  adapter.FederationApiAdapter - 🔓 Using relaxed SSL validation (trusting all certificates)
+2025-08-18 00:31:02.084 [main] INFO  utils.HttpLoggingUtil - 🌐 HTTP Request (curl format):
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - curl -X POST \
+  --header 'source: PROMOTION' \
+  --header 'clientName: PROMOTION_RECHARGE' \
+  --header 'version: V1' \
+  --header 'Content-Type: application/json' \
+  --header 'api-key: OGE2YWFjZjUtZTNiYi01MDkxLTUyMGEtNTc5NDUzODJlYzIx' \
+  --data '{
+  "primaryIds" : [ {
+    "id" : "918791913232",
+    "type" : "SI"
+  }, {
+    "id" : "6789123456",
+    "type" : "RTN"
+  } ]
+}' \
+  'https://audience-manager.india.airtel.com/adtechfederation/federation/user/profile'
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - 📥 HTTP Response:
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - Status Code: 200
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - Status Line: HTTP/1.1 200 OK
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil - Response Headers:
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil -   vary: accept-encoding
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil -   content-encoding: gzip
+2025-08-18 00:31:02.085 [main] INFO  utils.HttpLoggingUtil -   content-type: application/json
+2025-08-18 00:31:02.086 [main] INFO  utils.HttpLoggingUtil -   date: Sun, 17 Aug 2025 19:01:01 GMT
+2025-08-18 00:31:02.086 [main] INFO  utils.HttpLoggingUtil -   x-envoy-upstream-service-time: 20
+2025-08-18 00:31:02.086 [main] INFO  utils.HttpLoggingUtil -   server: envoy
+2025-08-18 00:31:02.086 [main] INFO  utils.HttpLoggingUtil -   transfer-encoding: chunked
+2025-08-18 00:31:02.086 [main] INFO  utils.HttpLoggingUtil - Response Body:
+2025-08-18 00:31:02.099 [main] INFO  utils.HttpLoggingUtil - {
+  "ruleEngineData" : {
+    "profiles" : [ {
+      "pref_comm_lang" : "English",
+      "aon" : 389,
+      "isAirtelService" : true,
+      "e_learner" : "0",
+      "circle_id" : "102",
+      "gender" : "female",
+      "affluent" : "0",
+      "act_date" : "2024-07-24T10:06:26Z",
+      "is_mapp" : "1",
+      "cust_type" : "B2C",
+      "si" : "918791913232",
+      "restrs" : "0",
+      "ott_audi" : "0",
+      "dlvry_exec" : "0",
+      "pymnt_mthd" : "Cash",
+      "fname" : "Natasha",
+      "og_b_d" : "2037-12-28T18:30:00Z",
+      "cust_class" : "Airtel Employee",
+      "si_lob" : "POSTPAID",
+      "fst_tag" : "0",
+      "rtn" : "8010175872",
+      "vipflag" : "Normal",
+      "cust_seg" : "Platinum",
+      "dev_4g_capable" : "1",
+      "bill_pn_rent" : 34900,
+      "staticEngine" : {
+        "CL_27485452528871196" : 1
+      },
+      "si_sts" : "Active",
+      "imei" : "867901056648547",
+      "circle" : "Delhi"
+    } ]
+  },
+  "userData" : {
+    "profiles" : [ {
+      "aon" : 389,
+      "isAirtelService" : true,
+      "circle_id" : "102",
+      "si" : "918791913232",
+      "si_lob" : "POSTPAID",
+      "circle" : "Delhi",
+      "rtn" : "8010175872"
+    } ]
+  }
+}
+2025-08-18 00:31:02.099 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.099 [main] INFO  adapter.FederationApiAdapter - 📥 Response Code: 200
+2025-08-18 00:31:02.099 [main] INFO  adapter.FederationApiAdapter - 📋 Response Body: {"ruleEngineData":{"profiles":[{"pref_comm_lang":"English","aon":389,"isAirtelService":true,"e_learner":"0","circle_id":"102","gender":"female","affluent":"0","act_date":"2024-07-24T10:06:26Z","is_mapp":"1","cust_type":"B2C","si":"918791913232","restrs":"0","ott_audi":"0","dlvry_exec":"0","pymnt_mthd":"Cash","fname":"Natasha","og_b_d":"2037-12-28T18:30:00Z","cust_class":"Airtel Employee","si_lob":"POSTPAID","fst_tag":"0","rtn":"8010175872","vipflag":"Normal","cust_seg":"Platinum","dev_4g_capable":"1","bill_pn_rent":34900,"staticEngine":{"CL_27485452528871196":1},"si_sts":"Active","imei":"867901056648547","circle":"Delhi"}]},"userData":{"profiles":[{"aon":389,"isAirtelService":true,"circle_id":"102","si":"918791913232","si_lob":"POSTPAID","circle":"Delhi","rtn":"8010175872"}]}}
+2025-08-18 00:31:02.099 [main] INFO  service.FederationService - ✅ Service: API call successful!
+2025-08-18 00:31:02.108 [main] INFO  service.FederationService - 🎯 Service: Response parsed successfully!
+2025-08-18 00:31:02.108 [main] INFO  controller.FederationController - ✅ Controller: User profile retrieved successfully!
+2025-08-18 00:31:02.108 [main] INFO  tests.FederationApiTest - 🔍 Validating ruleEngineData profiles...
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest - ✅ ruleEngineData profiles validated successfully
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - SI: 918791913232
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - RTN: 8010175872
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - Circle: Delhi
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - SI LOB: POSTPAID
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest - 🔍 Validating userData profiles...
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest - ✅ userData profiles validated successfully
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - SI: 918791913232
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - RTN: 8010175872
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - Circle: Delhi
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - SI LOB: POSTPAID
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest - 
+🎉 TEST PASSED! All profile data validation successful!
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest - 📊 Profile counts:
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - ruleEngineData profiles: 1
+2025-08-18 00:31:02.109 [main] INFO  tests.FederationApiTest -    - userData profiles: 1
+2025-08-18 00:31:02.110 [main] INFO  tests.FederationApiTest - ✅ Profile Data Validation Test - PASSED
+2025-08-18 00:31:02.110 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:31:02.110 [main] INFO  tests.FederationApiTest - 🏁 Profile Data Validation Test completed!
+
+2025-08-18 00:31:02.141 [main] INFO  tests.FederationApiTest - 
+⏱️  Starting Response Time Test...
+2025-08-18 00:31:02.142 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:31:02.142 [main] INFO  tests.FederationApiTest - 🧪 Created test request for response time test
+2025-08-18 00:31:02.142 [main] INFO  controller.FederationController - 🎮 Controller: Starting user profile retrieval...
+2025-08-18 00:31:02.142 [main] INFO  service.FederationService - 🔧 Service: Processing request...
+2025-08-18 00:31:02.142 [main] INFO  adapter.FederationApiAdapter - 🌐 Calling Federation API...
+2025-08-18 00:31:02.142 [main] INFO  adapter.FederationApiAdapter - 🔓 Using relaxed SSL validation (trusting all certificates)
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - 🌐 HTTP Request (curl format):
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - curl -X POST \
+  --header 'source: PROMOTION' \
+  --header 'clientName: PROMOTION_RECHARGE' \
+  --header 'version: V1' \
+  --header 'Content-Type: application/json' \
+  --header 'api-key: OGE2YWFjZjUtZTNiYi01MDkxLTUyMGEtNTc5NDUzODJlYzIx' \
+  --data '{
+  "primaryIds" : [ {
+    "id" : "918791913232",
+    "type" : "SI"
+  }, {
+    "id" : "6789123456",
+    "type" : "RTN"
+  } ]
+}' \
+  'https://audience-manager.india.airtel.com/adtechfederation/federation/user/profile'
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - 📥 HTTP Response:
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - Status Code: 200
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - Status Line: HTTP/1.1 200 OK
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - Response Headers:
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   vary: accept-encoding
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   content-encoding: gzip
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   content-type: application/json
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   date: Sun, 17 Aug 2025 19:01:01 GMT
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   x-envoy-upstream-service-time: 16
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   server: envoy
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil -   transfer-encoding: chunked
+2025-08-18 00:31:02.225 [main] INFO  utils.HttpLoggingUtil - Response Body:
+2025-08-18 00:31:02.226 [main] INFO  utils.HttpLoggingUtil - {
+  "ruleEngineData" : {
+    "profiles" : [ {
+      "pref_comm_lang" : "English",
+      "aon" : 389,
+      "isAirtelService" : true,
+      "e_learner" : "0",
+      "circle_id" : "102",
+      "gender" : "female",
+      "affluent" : "0",
+      "act_date" : "2024-07-24T10:06:26Z",
+      "is_mapp" : "1",
+      "cust_type" : "B2C",
+      "si" : "918791913232",
+      "restrs" : "0",
+      "ott_audi" : "0",
+      "dlvry_exec" : "0",
+      "pymnt_mthd" : "Cash",
+      "fname" : "Natasha",
+      "og_b_d" : "2037-12-28T18:30:00Z",
+      "cust_class" : "Airtel Employee",
+      "si_lob" : "POSTPAID",
+      "fst_tag" : "0",
+      "rtn" : "8010175872",
+      "vipflag" : "Normal",
+      "cust_seg" : "Platinum",
+      "dev_4g_capable" : "1",
+      "bill_pn_rent" : 34900,
+      "staticEngine" : {
+        "CL_27485452528871196" : 1
+      },
+      "si_sts" : "Active",
+      "imei" : "867901056648547",
+      "circle" : "Delhi"
+    } ]
+  },
+  "userData" : {
+    "profiles" : [ {
+      "aon" : 389,
+      "isAirtelService" : true,
+      "circle_id" : "102",
+      "si" : "918791913232",
+      "si_lob" : "POSTPAID",
+      "circle" : "Delhi",
+      "rtn" : "8010175872"
+    } ]
+  }
+}
+2025-08-18 00:31:02.226 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.226 [main] INFO  adapter.FederationApiAdapter - 📥 Response Code: 200
+2025-08-18 00:31:02.226 [main] INFO  adapter.FederationApiAdapter - 📋 Response Body: {"ruleEngineData":{"profiles":[{"pref_comm_lang":"English","aon":389,"isAirtelService":true,"e_learner":"0","circle_id":"102","gender":"female","affluent":"0","act_date":"2024-07-24T10:06:26Z","is_mapp":"1","cust_type":"B2C","si":"918791913232","restrs":"0","ott_audi":"0","dlvry_exec":"0","pymnt_mthd":"Cash","fname":"Natasha","og_b_d":"2037-12-28T18:30:00Z","cust_class":"Airtel Employee","si_lob":"POSTPAID","fst_tag":"0","rtn":"8010175872","vipflag":"Normal","cust_seg":"Platinum","dev_4g_capable":"1","bill_pn_rent":34900,"staticEngine":{"CL_27485452528871196":1},"si_sts":"Active","imei":"867901056648547","circle":"Delhi"}]},"userData":{"profiles":[{"aon":389,"isAirtelService":true,"circle_id":"102","si":"918791913232","si_lob":"POSTPAID","circle":"Delhi","rtn":"8010175872"}]}}
+2025-08-18 00:31:02.226 [main] INFO  service.FederationService - ✅ Service: API call successful!
+2025-08-18 00:31:02.228 [main] INFO  service.FederationService - 🎯 Service: Response parsed successfully!
+2025-08-18 00:31:02.228 [main] INFO  controller.FederationController - ✅ Controller: User profile retrieved successfully!
+2025-08-18 00:31:02.229 [main] INFO  tests.FederationApiTest - ⏱️  Response time: 86ms
+2025-08-18 00:31:02.229 [main] INFO  tests.FederationApiTest - ⏱️  Threshold: 1000ms
+2025-08-18 00:31:02.229 [main] INFO  tests.FederationApiTest - ✅ Response time is under 1000ms - PASSED!
+2025-08-18 00:31:02.229 [main] INFO  tests.FederationApiTest - ✅ Response Time Test - PASSED
+2025-08-18 00:31:02.229 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:31:02.229 [main] INFO  tests.FederationApiTest - 🏁 Response Time Test completed!
+
+2025-08-18 00:31:02.233 [main] INFO  tests.FederationApiTest - 
+🚀 Starting Federation API Test...
+2025-08-18 00:31:02.233 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:31:02.233 [main] INFO  tests.FederationApiTest - 🧪 Created test request with SI: 918791913232 and RTN: 6789123456
+2025-08-18 00:31:02.233 [main] INFO  controller.FederationController - 🎮 Controller: Starting user profile retrieval...
+2025-08-18 00:31:02.233 [main] INFO  service.FederationService - 🔧 Service: Processing request...
+2025-08-18 00:31:02.233 [main] INFO  adapter.FederationApiAdapter - 🌐 Calling Federation API...
+2025-08-18 00:31:02.233 [main] INFO  adapter.FederationApiAdapter - 🔓 Using relaxed SSL validation (trusting all certificates)
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - 🌐 HTTP Request (curl format):
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - curl -X POST \
+  --header 'source: PROMOTION' \
+  --header 'clientName: PROMOTION_RECHARGE' \
+  --header 'version: V1' \
+  --header 'Content-Type: application/json' \
+  --header 'api-key: OGE2YWFjZjUtZTNiYi01MDkxLTUyMGEtNTc5NDUzODJlYzIx' \
+  --data '{
+  "primaryIds" : [ {
+    "id" : "918791913232",
+    "type" : "SI"
+  }, {
+    "id" : "6789123456",
+    "type" : "RTN"
+  } ]
+}' \
+  'https://audience-manager.india.airtel.com/adtechfederation/federation/user/profile'
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - 📥 HTTP Response:
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - Status Code: 200
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - Status Line: HTTP/1.1 200 OK
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - Response Headers:
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   vary: accept-encoding
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   content-encoding: gzip
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   content-type: application/json
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   date: Sun, 17 Aug 2025 19:01:01 GMT
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   x-envoy-upstream-service-time: 18
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   server: envoy
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil -   transfer-encoding: chunked
+2025-08-18 00:31:02.316 [main] INFO  utils.HttpLoggingUtil - Response Body:
+2025-08-18 00:31:02.317 [main] INFO  utils.HttpLoggingUtil - {
+  "ruleEngineData" : {
+    "profiles" : [ {
+      "pref_comm_lang" : "English",
+      "aon" : 389,
+      "isAirtelService" : true,
+      "e_learner" : "0",
+      "circle_id" : "102",
+      "gender" : "female",
+      "affluent" : "0",
+      "act_date" : "2024-07-24T10:06:26Z",
+      "is_mapp" : "1",
+      "cust_type" : "B2C",
+      "si" : "918791913232",
+      "restrs" : "0",
+      "ott_audi" : "0",
+      "dlvry_exec" : "0",
+      "pymnt_mthd" : "Cash",
+      "fname" : "Natasha",
+      "og_b_d" : "2037-12-28T18:30:00Z",
+      "cust_class" : "Airtel Employee",
+      "si_lob" : "POSTPAID",
+      "fst_tag" : "0",
+      "rtn" : "8010175872",
+      "vipflag" : "Normal",
+      "cust_seg" : "Platinum",
+      "dev_4g_capable" : "1",
+      "bill_pn_rent" : 34900,
+      "staticEngine" : {
+        "CL_27485452528871196" : 1
+      },
+      "si_sts" : "Active",
+      "imei" : "867901056648547",
+      "circle" : "Delhi"
+    } ]
+  },
+  "userData" : {
+    "profiles" : [ {
+      "aon" : 389,
+      "isAirtelService" : true,
+      "circle_id" : "102",
+      "si" : "918791913232",
+      "si_lob" : "POSTPAID",
+      "circle" : "Delhi",
+      "rtn" : "8010175872"
+    } ]
+  }
+}
+2025-08-18 00:31:02.317 [main] INFO  utils.HttpLoggingUtil - =====================================
+2025-08-18 00:31:02.317 [main] INFO  adapter.FederationApiAdapter - 📥 Response Code: 200
+2025-08-18 00:31:02.317 [main] INFO  adapter.FederationApiAdapter - 📋 Response Body: {"ruleEngineData":{"profiles":[{"pref_comm_lang":"English","aon":389,"isAirtelService":true,"e_learner":"0","circle_id":"102","gender":"female","affluent":"0","act_date":"2024-07-24T10:06:26Z","is_mapp":"1","cust_type":"B2C","si":"918791913232","restrs":"0","ott_audi":"0","dlvry_exec":"0","pymnt_mthd":"Cash","fname":"Natasha","og_b_d":"2037-12-28T18:30:00Z","cust_class":"Airtel Employee","si_lob":"POSTPAID","fst_tag":"0","rtn":"8010175872","vipflag":"Normal","cust_seg":"Platinum","dev_4g_capable":"1","bill_pn_rent":34900,"staticEngine":{"CL_27485452528871196":1},"si_sts":"Active","imei":"867901056648547","circle":"Delhi"}]},"userData":{"profiles":[{"aon":389,"isAirtelService":true,"circle_id":"102","si":"918791913232","si_lob":"POSTPAID","circle":"Delhi","rtn":"8010175872"}]}}
+2025-08-18 00:31:02.317 [main] INFO  service.FederationService - ✅ Service: API call successful!
+2025-08-18 00:31:02.319 [main] INFO  service.FederationService - 🎯 Service: Response parsed successfully!
+2025-08-18 00:31:02.319 [main] INFO  controller.FederationController - ✅ Controller: User profile retrieved successfully!
+2025-08-18 00:31:02.319 [main] INFO  tests.FederationApiTest - ✅ Response received successfully
+2025-08-18 00:31:02.319 [main] INFO  tests.FederationApiTest - 
+🎉 TEST PASSED! Federation API returned 200 success!
+2025-08-18 00:31:02.319 [main] INFO  tests.FederationApiTest - ✅ Federation API Test - PASSED
+2025-08-18 00:31:02.319 [main] INFO  tests.FederationApiTest - =====================================
+2025-08-18 00:31:02.319 [main] INFO  tests.FederationApiTest - 🏁 Test completed!
+

@@ -1,0 +1,11 @@
+model/FederationRequest$PrimaryId.class
+utils/HttpLoggingUtil.class
+controller/FederationController.class
+model/FederationResponse.class
+model/FederationRequest.class
+model/FederationResponse$Profile.class
+service/FederationService.class
+model/FederationResponse$UserData.class
+config/ConfigManager.class
+adapter/FederationApiAdapter.class
+model/FederationResponse$RuleEngineData.class
